@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prepositions of Place & Time - Interactive Lesson</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-content">
+      <h1 class="main-title">Prepositions of Place & Time</h1>
+      <p class="subtitle">Master the art of using prepositions correctly!</p>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <div class="container">
+    <!-- Form with Netlify Forms -->
+    <form name="preposition-lesson" method="POST" data-netlify="true" action="/" netlify-honeypot="bot-field">
+      <!-- Hidden form name for Netlify -->
+      <input type="hidden" name="form-name" value="preposition-lesson">
+      
+      <!-- Honeypot field for spam protection -->
+      <p class="hidden">
+        <label>
+          Don't fill this out if you're human: <input name="bot-field" />
+        </label>
+      </p>
+
+      <!-- Student Information Section -->
+      <section class="section student-info-section">
+        <div class="section-header">
+          <h2 class="section-title">📝 Student Information</h2>
+        </div>
+        <div class="form-group-row">
+          <div class="form-group">
+            <label for="student-name" class="form-label">Student Name</label>
+            <input 
+              type="text" 
+              id="student-name" 
+              name="student-name" 
+              class="form-input" 
+              placeholder="e.g., Sara Benali"
+              required
+            >
+          </div>
+          <div class="form-group">
+            <label for="class-group" class="form-label">Class / Group</label>
+            <input 
+              type="text" 
+              id="class-group" 
+              name="class-group" 
+              class="form-input" 
+              placeholder="Example: 1BAC 1"
+              required
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Rules Section -->
+      <section class="section rules-section">
+        <div class="section-header">
+          <h2 class="section-title">📚 Rules & Examples</h2>
+        </div>
+
+        <!-- Prepositions of Time Card -->
+        <div class="rule-card fade-in">
+          <div class="rule-card-header">
+            <h3 class="rule-card-title">⏰ Prepositions of Time</h3>
+          </div>
+          <div class="rule-card-content">
+            <div class="preposition-item">
+              <div class="preposition-badge preposition-in">IN</div>
+              <div class="preposition-details">
+                <p class="preposition-usage"><strong>Used for:</strong> Parts of the day, Months, Years</p>
+                <ul class="examples-list">
+                  <li>I go to school <strong>in the morning</strong>.</li>
+                  <li>My birthday is <strong>in May</strong>.</li>
+                  <li>I moved here <strong>in 2020</strong>.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="preposition-item">
+              <div class="preposition-badge preposition-on">ON</div>
+              <div class="preposition-details">
+                <p class="preposition-usage"><strong>Used for:</strong> Days, Dates</p>
+                <ul class="examples-list">
+                  <li>We have English class <strong>on Monday</strong>.</li>
+                  <li>We don't go to school <strong>on March 6th</strong>.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="preposition-item">
+              <div class="preposition-badge preposition-at">AT</div>
+              <div class="preposition-details">
+                <p class="preposition-usage"><strong>Used for:</strong> Specific times</p>
+                <ul class="examples-list">
+                  <li>I wake up <strong>at 7 o'clock</strong>.</li>
+                  <li>I watch TV <strong>at night</strong>.</li>
+                  <li>We have lunch <strong>at noon</strong>.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prepositions of Place Card -->
+        <div class="rule-card fade-in">
+          <div class="rule-card-header">
+            <h3 class="rule-card-title">📍 Prepositions of Place</h3>
+          </div>
+          <div class="rule-card-content">
+            <div class="preposition-item">
+              <div class="preposition-badge preposition-in">IN</div>
+              <div class="preposition-details">
+                <p class="preposition-usage"><strong>Used for:</strong> Enclosed spaces, Countries, Cities</p>
+                <ul class="examples-list">
+                  <li>The book is <strong>in the box</strong>.</li>
+                  <li>She lives <strong>in Morocco</strong>.</li>
+                  <li>They work <strong>in Casablanca</strong>.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="preposition-item">
+              <div class="preposition-badge preposition-on">ON</div>
+              <div class="preposition-details">
+                <p class="preposition-usage"><strong>Used for:</strong> Surfaces, Streets, Floors</p>
+                <ul class="examples-list">
+                  <li>The pen is <strong>on the table</strong>.</li>
+                  <li>I live <strong>on Main Street</strong>.</li>
+                  <li>Her office is <strong>on the third floor</strong>.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="preposition-item">
+              <div class="preposition-badge preposition-at">AT</div>
+              <div class="preposition-details">
+                <p class="preposition-usage"><strong>Used for:</strong> Specific locations, Addresses, Points</p>
+                <ul class="examples-list">
+                  <li>Meet me <strong>at the school</strong>.</li>
+                  <li>She lives <strong>at 123 Oak Street</strong>.</li>
+                  <li>We'll meet <strong>at the bus stop</strong>.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Practice Section -->
+      <section class="section practice-section">
+        <div class="section-header">
+          <h2 class="section-title">🎯 Practice 1: Multiple Choice</h2>
+          <p class="section-description">Choose the correct preposition for each sentence.</p>
+        </div>
+
+        <!-- Question 1 -->
+        <div class="question-card fade-in">
+          <div class="question-box">
+            <span class="question-number">1</span>
+            <p class="question-text">I have English class _____ Monday mornings.</p>
+          </div>
+          <div class="answers-grid">
+            <label class="answer-option">
+              <input type="radio" name="question-1" value="in" required>
+              <span class="answer-button">IN</span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="question-1" value="on" required>
+              <span class="answer-button">ON</span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="question-1" value="at" required>
+              <span class="answer-button">AT</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question-card fade-in">
+          <div class="question-box">
+            <span class="question-number">2</span>
+            <p class="question-text">My birthday is _____ May.</p>
+          </div>
+          <div class="answers-grid">
+            <label class="answer-option">
+              <input type="radio" name="question-2" value="in" required>
+              <span class="answer-button">IN</span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="question-2" value="on" required>
+              <span class="answer-button">ON</span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="question-2" value="at" required>
+              <span class="answer-button">AT</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question-card fade-in">
+          <div class="question-box">
+            <span class="question-number">3</span>
+            <p class="question-text">I wake up _____ 7 o'clock every day.</p>
+          </div>
+          <div class="answers-grid">
+            <label class="answer-option">
+              <input type="radio" name="question-3" value="in" required>
+              <span class="answer-button">IN</span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="question-3" value="on" required>
+              <span class="answer-button">ON</span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="question-3" value="at" required>
+              <span class="answer-button">AT</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="question-card fade-in">
+          <div class="question-box">
+            <span class="question-number">4</span>
+            <p class="question-text">The book is _____ the table.</p>
+          </div>
+          <div class="answers-grid">
+            <label class="answer-option">
+              <input type="radio" name="question-4" value="in" required>
+              <span class="answer-button">IN</span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="question-4" value="on" required>
+              <span class="answer-button">ON</span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="question-4" value="at" required>
+              <span class="answer-button">AT</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="question-card fade-in">
+          <div class="question-box">
+            <span class="question-number">5</span>
+            <p class="question-text">She lives _____ Morocco.</p>
+          </div>
+          <div class="answers-grid">
+            <label class="answer-option">
+              <input type="radio" name="question-5" value="in" required>
+              <span class="answer-button">IN</span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="question-5" value="on" required>
+              <span class="answer-button">ON</span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="question-5" value="at" required>
+              <span class="answer-button">AT</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="question-card fade-in">
+          <div class="question-box">
+            <span class="question-number">6</span>
+            <p class="question-text">We'll meet _____ the bus stop.</p>
+          </div>
+          <div class="answers-grid">
+            <label class="answer-option">
+              <input type="radio" name="question-6" value="in" required>
+              <span class="answer-button">IN</span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="question-6" value="on" required>
+              <span class="answer-button">ON</span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="question-6" value="at" required>
+              <span class="answer-button">AT</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Question 7 -->
+        <div class="question-card fade-in">
+          <div class="question-box">
+            <span class="question-number">7</span>
+            <p class="question-text">I study _____ the afternoon.</p>
+          </div>
+          <div class="answers-grid">
+            <label class="answer-option">
+              <input type="radio" name="question-7" value="in" required>
+              <span class="answer-button">IN</span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="question-7" value="on" required>
+              <span class="answer-button">ON</span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="question-7" value="at" required>
+              <span class="answer-button">AT</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Question 8 -->
+        <div class="question-card fade-in">
+          <div class="question-box">
+            <span class="question-number">8</span>
+            <p class="question-text">The cat is sleeping _____ the box.</p>
+          </div>
+          <div class="answers-grid">
+            <label class="answer-option">
+              <input type="radio" name="question-8" value="in" required>
+              <span class="answer-button">IN</span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="question-8" value="on" required>
+              <span class="answer-button">ON</span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="question-8" value="at" required>
+              <span class="answer-button">AT</span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Submit Section -->
+      <section class="section submit-section">
+        <button type="submit" class="submit-button">
+          <span class="submit-icon">✓</span>
+          <span class="submit-text">Submit Answers</span>
+        </button>
+        <p class="submit-note">Your answers will be saved.</p>
+        <div class="form-thank-you hidden" id="form-thank-you" aria-live="polite">
+          <span class="form-thank-you-icon">✅</span>
+          <span class="form-thank-you-text">Thank you!</span>
+        </div>
+      </section>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
